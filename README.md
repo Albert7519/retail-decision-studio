@@ -1,5 +1,7 @@
 # Retail Decision Studio
 
+[Try the interactive demo](https://albert7519.github.io/projects/retail/)
+
 An offline order desk for a fresh-food counter. **Choose a quantity, commit the order, then reconcile sales, waste and missed demand.** Open [index.html](index.html) locally. No sign-in, server, external service or customer data is involved.
 
 ![Expected contribution across order quantities](figure.svg)
