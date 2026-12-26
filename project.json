@@ -1,0 +1,12 @@
+{
+  "slug": "retail",
+  "title": "Retail Decision Studio",
+  "heading": "How many should arrive at 6 pm?",
+  "tag": "Product engineering  /  Retail Decision Studio",
+  "deck": "Fresh food can sell out before the delivery arrives or expire before the evening rush. Set the store conditions, choose a restock quantity and see what happens at closing time.",
+  "credit": "Aibo Ge  ·  Group project lead and primary builder. This independent two-window model uses synthetic assumptions. It demonstrates a workflow without production systems or store data.",
+  "scripts": [
+    "engine.js",
+    "demo/view.js"
+  ]
+}
